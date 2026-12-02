@@ -1,22 +1,23 @@
-# Meu Site Pessoal / Portfólio
+# Personal website
 
-Este site foi criado para compartilhar minha jornada como **analista de dados** e, 
-futuramente, funcionar como um **portfólio profissional**.
+A minimal personal website built with HTML and CSS.
 
-Desenvolvido com a ajuda do [Lovable](https://lovable.dev/), que facilitou o processo 
-e acelerou a construção, mantendo o foco na qualidade e no design.
+[Visit website](https://lopeshpedro.github.io/)
 
-## O que você encontra aqui
+Work in progress.
 
-- Algumas informações sobre mim
-- Serviços que você poderá solicitar (em breve)
-- Portfólio para expor meus projetos
-- Formas de contato
+## Structure
 
-⚠️ **Obs.:** Este site é um **protótipo**.
-Algumas funcionalidades ainda não estão ativas.
+```text
+index.html
+style.css
+README.md
+```
 
-Sei que ainda está longe do ideal, mas já é um começo! 
-Aos poucos, vou ajustando e aprimorando.
+## Run locally
 
-^_^ Espero que goste!
+Open `index.html` in a browser. No dependencies or build steps required. Social icons are inline SVGs.
+
+## Deploy
+
+Push the files to the repository and configure GitHub Pages to deploy from the branch containing `index.html`, using the root (`/`) folder.
